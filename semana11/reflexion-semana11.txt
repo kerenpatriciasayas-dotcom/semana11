@@ -1,0 +1,11 @@
+Considero que una plataforma tecnológica que promueve la participación ciudadana debe
+contar con una base de datos, autenticación de usuarios y protección de la información para
+funcionar de manera segura y organizada. La base de datos permite almacenar y administrar 
+toda la información de las causas, los usuarios y las participaciones, facilitando su 
+consulta y actualización. La autenticación de usuarios ayuda a verificar la identidad 
+de las personas que ingresan a la plataforma y evita que personas no autorizadas accedan 
+a funciones o información privada. Además, proteger la información es fundamental para 
+cuidar los datos personales, prevenir el uso indebido de la información y generar 
+confianza entre los usuarios. De esta manera, la plataforma puede ofrecer un servicio 
+más seguro, confiable y útil para toda la comunidad, fomentando una participación ciudadana 
+responsable y transparente.

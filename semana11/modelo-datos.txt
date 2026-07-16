@@ -1,0 +1,25 @@
+Entidad: Usuario
+
+Campos principales:
+- id
+- nombre
+- correo
+- contraseña
+
+Propósito:
+Guardar la información de las personas registradas en la plataforma para que puedan acceder 
+y participar.
+
+
+Entidad: Evento
+
+Campos principales:
+- id
+- titulo
+- descripcion
+- fecha
+- lugar
+
+Propósito:
+Registrar los eventos comunitarios que se realizarán para informar a los usuarios y
+ fomentar su participación.

@@ -1,0 +1,27 @@
+Formulario para crear una causa.
+
+Los usuarios encontrarían un espacio donde puedan registrar una nueva causa comunitaria. 
+Allí ingresarían información como el título, una breve descripción y la fecha correspondiente
+El formulario estaría organizado para que el proceso de creación sea rápido y sencillo.
+De esta forma, cualquier persona podría compartir una iniciativa con la comunidad.
+
+Botón para apoyar una causa.
+
+Junto a cada causa aparecería un botón que permita brindar apoyo con un solo clic. Al 
+utilizarlo, el sistema registraría automáticamente la participación del usuario. Esta 
+opción facilitaría que más personas respalden las iniciativas de interés. Además, sería una
+función simple y fácil de utilizar.
+
+Contador de apoyos.
+
+Cada publicación mostraría un contador con la cantidad de apoyos que ha recibido. Este
+número aumentaría automáticamente cuando un usuario registre su apoyo. Así, la comunidad
+podría identificar cuáles causas tienen mayor participación. El contador solo mostraría 
+la cantidad de apoyos sin revelar datos personales.
+
+Vista de causas disponibles.
+
+Las causas se presentarían en una lista organizada para que los usuarios puedan consultarlas
+fácilmente. En cada una se visualizaría el título, la descripción y la fecha de publicación.
+Esto permitiría conocer las diferentes iniciativas antes de decidir apoyarlas. La
+información se mostraría de forma clara, ordenada y sin exponer datos privados.
